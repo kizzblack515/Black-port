@@ -1,0 +1,43 @@
+body {
+  box-sizing: border-box;
+  background-color: black;
+  color: white;
+}
+
+header h1 {
+  font-size: 50px;
+  font-weight: bold;
+  font-family: 'bold', sans-serif;
+  text-align: center;
+  margin-top: 50px
+}
+
+.contacts {
+  margin-top: 200px;
+}
+
+.contacts-item {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.contacts-item a {
+  text-decoration: none;
+  margin: 20px;
+}
+
+.contacts-item a i {
+  color: white;
+  font-size: 50px;
+  color: #ababab;
+  transition: transform 0.5s;
+}
+
+.contacts-item a i:hover {
+  color: #ff004f;
+  transform: translateY(-5px);
+}
+
+
+
